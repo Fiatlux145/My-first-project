@@ -2,7 +2,7 @@
 
 ## Fichiers
 
-- `LE_CODEX_DU_SANG.pdf` : le livre mis en page (format A5, 133 pages), de la couverture au dos.
+- `LE_CODEX_DU_SANG.pdf` : le livre mis en page (format A5, 196 pages), de la couverture au dos.
 - `LE_CODEX_DU_SANG.docx` : la même version, modifiable dans Word ou Google Docs.
 - `texte/*.md` : le texte source corrigé, une partie par fichier.
 - `build/build.py` : régénère le PDF et le DOCX après une modification (`python3 build/build.py`).
@@ -77,6 +77,21 @@
 3. **Pentacles de Saturne, Vénus et Lune** : illustrés (plomb, cuivre, argent), dans le style des autres sceaux.
 4. **Préface** : signée FiatluxSpirit.
 5. **Tarot** : chaque arcane (I à XXI) a maintenant sa carte, placée à droite de son texte. Le triptyque original du Pendu est conservé dans la section 27.2.
+
+## Nouvelle partie : Le Système nerveux et le Sang (troisième passe)
+
+Une Partie VIII entièrement nouvelle (63 pages, chapitres 29 à 36) a été insérée avant la synthèse finale, qui devient la **Partie IX** (son chapitre 29 devient le chapitre 37). L'avant-propos annonce désormais neuf parties.
+
+- **29. Les Deux Arbres** : l'Arbre de Feu (nerf, Mercure) et l'Arbre de Sève (sang, Soleil et Mars), tableau des correspondances, le Seuil gardé (barrière hémato-encéphalique).
+- **30. Le Cerveau** : le tribut de sang de la Couronne, les trois demeures, les deux Luminaires (pinéale, hypophyse), la Rosée de la Couronne (liquide céphalo-rachidien), méditation.
+- **31. La Moelle épinière** : les 31 paires de nerfs rachidiens, les 12 vertèbres thoraciques et les 12 signes, la mémoire du dos, Rituel de l'Échelle vertébrale.
+- **32. Le Système nerveux autonome** : les deux Marées (sympathique et parasympathique, Pingala et Ida), le nerf vague, le cœur et son nœud sinusal, la Cohérence du Fleuve, le baroréflexe, Rituel des deux Marées.
+- **33. Le Ventre** : le système nerveux entérique, le plexus solaire, les peurs héritées, la bénédiction des nourritures, Rituel du Soleil du ventre.
+- **34. Les Nerfs et les Lignées** : la transmission (exemple, secrets, épigénétique présentée avec prudence), lutte, fuite et figement, signatures nerveuses des neuf Lignées, Rituel de déliement.
+- **35. Les Sens et la Peau** : les cinq sens et leurs astres, la peau, les mains consacrées, le sommeil et les rêves de lignée.
+- **36. Programme** : les sept Centres de l'Alliance, Rituel de l'Alliance des deux Arbres, programme de 28 jours, grille d'auto-évaluation, Grande Incantation, précautions.
+
+Les faits anatomiques cités (débit sanguin du cerveau, liquide céphalo-rachidien, nerf vague, cohérence cardiaque, nerfs rachidiens) sont exacts ; les correspondances symboliques sont présentées comme telles, et chaque rituel est accompagné de ses précautions.
 
 ## Point encore ouvert
 

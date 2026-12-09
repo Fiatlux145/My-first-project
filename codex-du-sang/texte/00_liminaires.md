@@ -22,7 +22,7 @@ Ce livre est né d'une question simple, qui m'a longtemps habité : *que transpo
 
 ## Comment ce livre est construit {.unnumbered}
 
-L'ouvrage s'ouvre sur un **Prologue rituel**, qui prépare l'espace et la conscience du lecteur. Il se déploie ensuite en huit parties :
+L'ouvrage s'ouvre sur un **Prologue rituel**, qui prépare l'espace et la conscience du lecteur. Il se déploie ensuite en neuf parties :
 
 - **Partie I — Fondements théoriques et essence spirituelle du sang** : le souffle, le pouls, la conscience de la lignée, la numérologie vibratoire et les premiers rituels de purification. C'est le socle de tout le reste ; il est indispensable de le travailler en premier.
 - **Partie II — Haute magie et consécration** : l'alliance avec les Ancêtres de Lumière et la protection du cercle rituel.
@@ -31,7 +31,8 @@ L'ouvrage s'ouvre sur un **Prologue rituel**, qui prépare l'espace et la consci
 - **Partie V — Rituels avancés de purification et de soutien généalogique** : la dissolution des vœux karmiques et la sanctification de la demeure.
 - **Partie VI — Approfondissement des pratiques et manifestations éthériques** : la cartographie subtile du système vasculaire et la libération des nœuds ancestraux.
 - **Partie VII — Le Tarot de la Sève** : les vingt-deux Arcanes majeurs relus à la lumière du sang et de la lignée.
-- **Partie VIII — Harmonisation et synthèse somatique** : l'union du souffle, du pouls et du sceau, couronnement de l'œuvre.
+- **Partie VIII — Le Système nerveux et le Sang** : l'alliance de l'Arbre de Feu et de l'Arbre de Sève ; le cerveau, la moelle, les deux marées du système autonome, le ventre, les sens, la mémoire nerveuse des lignées, et un programme d'harmonisation de vingt-huit jours.
+- **Partie IX — Harmonisation et synthèse somatique** : l'union du souffle, du pouls et du sceau, couronnement de l'œuvre.
 
 Le livre se referme sur la **Clôture rituelle du Codex** et sur un **mot de fin**.
 

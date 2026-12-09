@@ -97,3 +97,8 @@ img.carte { float: right; width: 34mm !important; height: auto; margin: 1mm 0 2m
   border: 0.6pt solid #b99c62; box-shadow: 0 0 0 1.2pt #fff, 0 0 0 1.8pt #7a1218; }
 p:has(> img.carte) + p { text-indent: 0; }
 h3 { clear: both; }
+
+/* Les longs tableaux (7 lignes et plus) peuvent continuer sur la page suivante */
+table:has(tbody tr:nth-child(7)) { break-inside: auto; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
