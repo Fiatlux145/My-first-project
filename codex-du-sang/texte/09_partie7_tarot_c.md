@@ -2,6 +2,8 @@
 
 ### 28.1 L'Arcane XVI — La Maison Dieu de la Sève : l'Éclair de l'Asha et l'Effondrement du faux temple
 
+![](images/arcane-16.jpg){.carte width=32%}
+
 Survenant tel l'éclair purificateur dans la nuit de l'ignorance, La Maison Dieu de la Sève incarne la rupture foudroyante des illusions et la libération de la conscience somatique. En anatomie subtile et en physiologie hermétique, cet Arcane régit le choc vasomoteur soudain, la décharge du système nerveux sympathique, l'irruption fulgurante du Prana dans les capillaires obstrués et la rupture des stases sclérosées. L'Éclair de l'Asha traverse l'arbre vasculaire avec la puissance du tonnerre céleste, brisant l'étau des contractions chroniques et forçant les portes des micro-vaisseaux engourdis à s'ouvrir devant le flux de la lumière incréée.
 
 Dans le décodage généalogique et la mémoire du clan, cet Arcane orchestre l'effondrement des dynasties d'orgueil et entre en résonance directe avec la sous-fréquence du Nombre Cassé 16. La Maison Dieu précipite la chute des faux patriarches, met à nu les mensonges fondateurs et libère l'âme des forteresses d'illusion familiale. Elle démolit les édifices de faux prestige et les apparences trompeuses sous lesquels les aïeux ont dissimulé leurs faillites morales, permettant aux descendants de reconstruire leur temple somatique sur la roche de la vérité et de l'humilité spirituelle.
@@ -15,6 +17,8 @@ Le protocole de méditation somatique et le rituel d'activation s'exécutent dur
 :::
 
 ### 28.2 L'Arcane XVII — L'Étoile de la Sève : la Rosée céleste et l'Irrigation d'espérance
+
+![](images/arcane-17.jpg){.carte width=32%}
 
 Après la tempête purificatrice du tonnerre s'épanche la grâce tranquille de L'Étoile de la Sève, baume de concorde et source d'espérance éternelle. En anatomie subtile et en physiologie hermétique, cet Arcane domine la microcirculation périphérique, l'oxygénation cellulaire douce, la régénération des endothéliums vasculaires et l'infusion du fluide éthérique de l'Asha dans le plasma apaisé. L'Étoile est la jeune fille céleste qui verse les eaux rituelles sur la terre du corps, rétablissant la porosité harmonieuse des membranes et la nutrition subtile de chaque tissu somatique.
 
@@ -30,6 +34,8 @@ Le protocole rituel s'accomplit par le Rituel des Sept Étoiles d'Eau et la méd
 
 ### 28.3 L'Arcane XVIII — La Lune de la Sève : l'Océan subconscient et les Marées matricielles
 
+![](images/arcane-18.jpg){.carte width=32%}
+
 Plongée solennelle dans le miroir des eaux nocturnes, La Lune de la Sève gouverne l'immensité de l'inconscient et la mémoire des origines amniotiques. En anatomie subtile et en physiologie hermétique, cet Arcane régit le système veineux profond, la circulation lymphatique nocturne, les rythmes hormonaux lunaires et la résonance entre le liquide céphalo-rachidien et le plasma sanguin. La Lune commande le reflux des marées intérieures, berçant le corps somatique dans les eaux de la gestation, mais exposant l'être aux mirages de l'astral inférieur si la conscience manque d'ancrage.
 
 Dans le décodage généalogique, cet Arcane impose la traversée des eaux troubles de la lignée maternelle et la confrontation avec les fantômes non apaisés. En résonance intime avec la Lune Noire (Lilith), La Lune met à nu les secrets de naissance, les enfantements cachés, les hantises héréditaires et les folies familiales dissimulées. Elle exige de l'officiant qu'il traverse les marais de l'inconscient du clan avec le flambeau de la lucidité, transmutant l'angoisse en clairvoyance médiumnique.
@@ -43,6 +49,8 @@ Le protocole rituel s'exécute par le Protocole de la Traversée des Deux Tours,
 :::
 
 ### 28.4 L'Arcane XIX — Le Soleil de la Sève : le Cœur christique et la Souveraineté solaire du sang
+
+![](images/arcane-19.jpg){.carte width=32%}
 
 Triomphe radieux de la lumière accomplie et centre rayonnant du temple somatique, Le Soleil de la Sève irradie la chair de sa splendeur divine. En anatomie subtile et en physiologie hermétique, cet Arcane régit le rayonnement du ventricule gauche, la pleine magnétisation de l'atome de fer de l'hémoglobine par le Feu solaire, l'harmonisation du plexus solaire et la vitalité rayonnante du plasma. Le Soleil est le trône de l'Esprit au cœur du ventricule cardiaque, diffusant l'Or spirituel dans tout l'arbre circulatoire et illuminant chaque cellule d'une santé rayonnante.
 
@@ -58,6 +66,8 @@ Le protocole rituel comprend le Rituel du Disque d'Or au ventricule gauche et la
 
 ### 28.5 L'Arcane XX — Le Jugement de la Sève : l'Appel de la Trompette éthérique et le Réveil de la Lignée
 
+![](images/arcane-20.jpg){.carte width=32%}
+
 Sonnerie sacrée retentissant dans les profondeurs du temple somatique, Le Jugement de la Sève proclame la résurrection de la conscience et l'éveil des potentiels endormis. En anatomie subtile et en physiologie hermétique, cet Arcane gouverne l'éveil vibratoire de l'ADN subtil et de la mémoire cellulaire, la résonance du Verbe dans la cage thoracique et le système nerveux central, ainsi que le réveil foudroyant des forces vitales assoupies. Le Jugement insuffle le souffle de la résurrection au cœur de la charpente osseuse, arrachant le sang à sa stase pour qu'il réponde à l'appel de l'Origine.
 
 Dans le décodage généalogique, cet Arcane orchestre l'appel solennel des Ancêtres de la Lignée Glorieuse et le jugement dernier des dettes familiales soldées. Le Jugement relève de leurs sarcophages de honte les aïeux pardonnés, rétablit les déchus dans leur dignité originelle et intègre consciemment la mission spirituelle dont l'officiant hérite, au service du Grand Œuvre.
@@ -71,6 +81,8 @@ Le protocole rituel applique le Protocole de la Trompette de l'Asha (souffle son
 :::
 
 ### 28.6 L'Arcane XXI — Le Monde de la Sève : l'Accomplissement somatique et la Couronne des quatre Éléments
+
+![](images/arcane-21.jpg){.carte width=32%}
 
 Couronnement suprême de l'alchimie sanguine et apothéose du Codex du Sang, Le Monde de la Sève consacre l'intégration parfaite de l'Esprit dans la matière sanctifiée. En anatomie subtile et en physiologie hermétique, cet Arcane réalise l'unité parfaite des systèmes circulatoire, nerveux, lymphatique et endocrinien, ainsi que l'alignement intégral des sept portes vasculaires et de la Sushumna sanguine, transmutant définitivement le corps physique en un Temple de Lumière inébranlable et incorruptible.
 

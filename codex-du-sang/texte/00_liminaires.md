@@ -10,6 +10,10 @@ Le lecteur y trouvera une doctrine, des protocoles, des prières et des rituels.
 
 Puisse chaque lecteur aborder ces pages avec le respect qu'elles demandent, la prudence qu'elles recommandent et l'ouverture qu'elles méritent. Le sang se souvient : il appartient désormais à chacun d'apprendre à l'écouter.
 
+::: signature
+FiatluxSpirit
+:::
+
 # Avant-propos {.unnumbered .liminaire}
 
 Ce livre est né d'une question simple, qui m'a longtemps habité : *que transportons-nous, dans nos veines, de ceux qui nous ont précédés ?* Les traits du visage, les forces et les fragilités du corps, certes. Mais aussi, je l'ai peu à peu compris, des peurs qui ne sont pas les nôtres, des serments que nous n'avons jamais prononcés, des silences dont nous ignorons l'origine, et parfois des dons que personne, dans la famille, n'a osé nommer.

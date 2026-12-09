@@ -37,6 +37,8 @@ La validation ultime de la voyance s'accomplit par la technique souveraine du Sa
 
 ### 25.1 L'Arcane I — Le Bateleur du Sang : l'Impulsion du Fer et le Premier Souffle
 
+![](images/arcane-01.jpg){.carte width=32%}
+
 Au seuil du grand déploiement du Tarot de la Sève se dresse Le Bateleur du Sang, étincelle primordiale et principe actif de l'incarnation spirituelle dans le temple corporel. Sur le plan de l'anatomie subtile et de la physiologie hermétique, cet Arcane gouverne l'atome de fer martial logé au cœur même de l'hémoglobine. C'est en cet atome d'acier divin que s'accomplit le miracle du premier battement systolique, l'impulsion originelle propulsant le fluide réoxygéné à travers le réseau artériel. Le Bateleur incarne l'éveil du magicien somatique : l'esprit qui prend pleinement conscience de son pouvoir d'action sur la matière, transformant la sensation passive de la chair en un instrument d'alignement souverain sur l'Asha.
 
 Dans le décodage généalogique et la mémoire du clan, Le Bateleur marque le passage glorieux des pionniers de la lignée. Il représente l'ancêtre fondateur qui, par la force de sa volonté et la pureté de son intention, a su briser l'inertie karmique des générations précédentes pour instaurer une dynamique nouvelle. Cet Arcane symbolise la rupture sacrée avec la résignation héréditaire et porte l'élan créateur de la première génération initiée. Il rappelle à l'officiant qu'il détient dans ses propres artères la capacité originelle de recommencer le monde, de tracer des voies inédites et d'affranchir sa descendance du fardeau des défaites oubliées.
@@ -50,6 +52,8 @@ Le protocole de méditation somatique et le rituel d'activation s'exécutent dur
 :::
 
 ### 25.2 L'Arcane II — La Papesse de la Sève : le Voile de la Matrice et la Gnose du Sang
+
+![](images/arcane-02.jpg){.carte width=32%}
 
 Entourée des voiles du mystère et gardienne des sanctuaires profonds, La Papesse de la Sève régit l'alchimie invisible des fluides corporels. Dans l'anatomie subtile et la physiologie hermétique, cet Arcane correspond au système lymphatique, au plasma incolore et à la filtration des sécrétions glandulaires, sous la régence de la glande pituitaire (l'hypophyse). La Papesse est la mémoire passive et la réceptivité absolue de l'organisme ; elle conserve en son sein le livre scellé des vérités cellulaires, distillant le baume lustral qui purifie la sève de ses scories avant toute projection martiale dans le monde extérieur.
 
@@ -65,6 +69,8 @@ Le protocole rituel s'amorce par l'application du Voile de Fer (onction de myrrh
 
 ### 25.3 L'Arcane III — L'Impératrice du Sang : la Matrice d'Abondance et la Sève fleurie
 
+![](images/arcane-03.jpg){.carte width=32%}
+
 Épanouissement radieux de la vie et souveraine du royaume de la chair, L'Impératrice du Sang incarne la fécondité, la beauté et l'expansion généreuse du fluide vital. En anatomie subtile, elle gouverne le réseau veineux, le fonctionnement du foie — laboratoire alchimique de la régénération —, le système endocrinien et la matrice de vie. L'Impératrice est l'intelligence créatrice qui transforme l'oxygène et les sels minéraux en une sève nourricière, irriguant chaque organe avec une grâce majestueuse et maintenant l'équilibre de l'abondance dans tout l'édifice somatique.
 
 Au niveau du décodage généalogique, cet Arcane consacre la royauté du foyer et la fertilité bénie de l'arbre généalogique. L'Impératrice dissout les mémoires de disette, de misère et de privation léguées par les ancêtres qui ont souffert de la famine ou de la ruine. Elle réintroduit dans la lignée le droit inaliénable à la prospérité, à l'amour et à la célébration de la vie, permettant aux descendants de s'épanouir sans culpabilité d'accéder au bonheur que leurs aïeux n'ont pas connu.
@@ -79,6 +85,8 @@ Pour le protocole de méditation et le rituel d'activation, l'initié réalise l
 
 ### 25.4 L'Arcane IV — L'Empereur de la Sève : le Trône de Fer et la Structure de la Lignée
 
+![](images/arcane-04.jpg){.carte width=32%}
+
 Ancrage inébranlable et bastion du temple somatique, L'Empereur de la Sève érige l'autorité de la Loi divine au cœur de la matière. Dans l'anatomie subtile et la physiologie hermétique, cet Arcane domine la charpente osseuse, la régulation de la pression artérielle, la citadelle du système immunitaire et la crosse aortique. L'Empereur est la force de densification saturnienne et martiale qui maintient la posture verticale de l'être, garantissant que le fluide vital ne se disperse pas dans les vaines turbulences du monde, mais demeure rigoureusement canalisé par une structure invincible.
 
 Dans le décodage généalogique, L'Empereur personnifie la figure du Père, l'autorité du nom patronymique, la loi de l'arbre et les promesses de protection faites par les anciens du clan. Il représente la lignée des hommes justes, des bâtisseurs et des protecteurs qui ont versé leur sueur et leur sang pour défendre le sanctuaire familial. Cet Arcane permet de guérir les blessures d'abandon paternel, de rétablir la légitimité patronymique et d'extirper les tares de la tyrannie ou de l'impuissance masculine transmises par la lignée des pères.
@@ -92,6 +100,8 @@ Le protocole rituel combine le Rituel de l'Ancre d'Acier et la méditation de la
 :::
 
 ### 25.5 L'Arcane V — Le Pape (le Hiérophante de la Sève) : le Pont de l'Asha et la Parole de l'Alliance
+
+![](images/arcane-05.jpg){.carte width=32%}
 
 Pont sacré jeté entre le Ciel et la Terre somatique, Le Pape — ou Hiérophante de la Sève — est le maître de la transmission théurgique et de l'enseignement initiatique. En anatomie subtile, cet Arcane régit les carotides droite et gauche, le larynx, la glande thyroïde et l'appareil phonatoire. Il gouverne la transmission du Souffle de l'Asha dans la parole proférée, transmutant l'air pulmonaire en Verbe fait sève. Le Hiérophante assure l'irrigation équilibrée du cerveau par le sang sanctifié, permettant à la conscience de l'officiant de recevoir les bénédictions directes du Collège des Maîtres invisibles.
 

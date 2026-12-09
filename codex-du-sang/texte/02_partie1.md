@@ -31,9 +31,11 @@ Une fois l'ancrage établi, l'initié dirige la circulation du Prana et du Feu d
 
 1. **Porte de la Crosse aortique (le Soleil du Cœur)** : foyer central de distribution. Inspirez le Prana directement dans le ventricule gauche et projetez une lumière rubis et dorée dans la crosse aortique pour ouvrir l'irrigation majeure.
 2. **Portes carotidiennes (le Verbe et la Vision)** : dirigez le flux vers les carotides droite et gauche. Éveillez la clarté du mental, la perception clairvoyante et la pureté du verbe théurgique.
-3. **Portes subclavières et brachiales (les Mains d'action)** : irradiez la sève jusqu'aux artères des bras et des paumes pour consacrer le toucher rituel et la projection magique.
-4. **Portes des plexus rénaux (la Filtration alchimique)** : guidez le souffle au niveau des artères rénales pour purifier le plasma des résidus de peur et des mémoires d'amertume.
-5. **Porte iliaque et portes fémorales (les Racines de la Lignée)** : faites descendre l'Onde d'Or dans les artères iliaques et fémorales jusqu'aux pieds, scellant l'alliance avec la Terre et la mémoire des aïeux.
+3. **Porte du Cercle de Willis (la Couronne de la Vision)** : élevez l'Onde d'Or jusqu'au cercle artériel qui ceint la base du cerveau, sous le troisième œil. Visualisez une couronne de lumière rubis irriguer la glande pinéale et ouvrir la vision intérieure de l'Asha.
+4. **Portes subclavières et brachiales (les Mains d'action)** : irradiez la sève jusqu'aux artères des bras et des paumes pour consacrer le toucher rituel et la projection magique.
+5. **Porte du Tronc cœliaque et de la Veine porte (le Laboratoire hépatique)** : conduisez le souffle vers le carrefour qui nourrit le foie, la rate et l'estomac. Le foie, athanor du corps, y transmute les nourritures en sève ; visualisez un feu doux et doré y consumer les poisons de l'amertume et de la colère retenue.
+6. **Portes des plexus rénaux (la Filtration alchimique)** : guidez le souffle au niveau des artères rénales pour purifier le plasma des résidus de peur et des mémoires d'amertume.
+7. **Porte iliaque et portes fémorales (les Racines de la Lignée)** : faites descendre l'Onde d'Or dans les artères iliaques et fémorales jusqu'aux pieds, scellant l'alliance avec la Terre et la mémoire des aïeux.
 
 #### Degré III — La Respiration circulaire de l'Asha
 
@@ -272,7 +274,7 @@ Les neuf nombres fondamentaux révèlent la **Grille des neuf Lignées archétyp
 2. **Lignée 2 — Le Gardien de l'Alliance et le Médiateur** : sang d'eau et de réceptivité. *Vocation* : pacifier, réunir, servir de canal intuitif. *Tares* : passivité, dépendance affective, fuite de l'action.
 3. **Lignée 3 — Le Bâtisseur du Verbe et le Créateur** : sang d'air et d'expansion. *Vocation* : exprimer la beauté, transmettre la gnose. *Tares* : éparpillement, mensonge profane, vanité des apparences.
 4. **Lignée 4 — Le Pilier de Roche et le Protecteur** : sang de terre et de discipline. *Vocation* : ancrer la loi, préserver le temple. *Tares* : rigidité saturnienne, obsession du contrôle, peur du changement.
-5. **Lignée 5 — Le Voyageur de l'Asha et l'Alchimiste** : sang d'air et de mouvement. *Vocation* : transmuter la matière, briser les dogmes. *Tares* : instabilité, excès des sens, dispersion vitale.
+5. **Lignée 5 — Le Voyageur de l'Asha et l'Alchimiste** : sang de vif-argent et de mouvement. *Vocation* : transmuter la matière, briser les dogmes. *Tares* : instabilité, excès des sens, dispersion vitale.
 6. **Lignée 6 — Le Prêtre du Foyer et l'Harmonisateur** : sang vénusien et d'amour sacré. *Vocation* : soigner, restaurer l'équilibre de l'arbre. *Tares* : perfectionnisme étouffant, culpabilité héréditaire.
 7. **Lignée 7 — Le Sage solitaire et le Chercheur d'Éther** : sang hermétique et de contemplation. *Vocation* : percer les mystères, guider par la gnose. *Tares* : misanthropie, orgueil intellectuel, mélancolie.
 8. **Lignée 8 — Le Souverain du Fer et de la Justice** : sang martial et de pouvoir. *Vocation* : mener le Grand Œuvre, exercer une autorité équitable. *Tares* : abus de pouvoir, spoliation, vengeance.

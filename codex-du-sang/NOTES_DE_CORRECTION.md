@@ -2,7 +2,7 @@
 
 ## Fichiers
 
-- `LE_CODEX_DU_SANG.pdf` : le livre mis en page (format A5, 129 pages), de la couverture au dos.
+- `LE_CODEX_DU_SANG.pdf` : le livre mis en page (format A5, 133 pages), de la couverture au dos.
 - `LE_CODEX_DU_SANG.docx` : la même version, modifiable dans Word ou Google Docs.
 - `texte/*.md` : le texte source corrigé, une partie par fichier.
 - `build/build.py` : régénère le PDF et le DOCX après une modification (`python3 build/build.py`).
@@ -70,10 +70,14 @@
 - J'ai ajouté quelques précautions dans les rituels : la lame ne touche jamais la peau, une gorgée du calice suffit, les jambes sont simplement surélevées pour le Pendu. J'ai aussi ajouté un avertissement de santé dans l'avant-propos. Ces ajouts protègent le lecteur, et vous protègent comme auteur.
 - Petits ajouts pour aider le lecteur : un exemple de calcul de la FRS (4.1), un tableau des Éléments (12.1) et un tableau des positions de tirage (24.2).
 
-## Points à trancher par l'auteur
+## Points tranchés (deuxième passe)
 
-1. **Les « Sept Vortex »** (1.2, Degré II) : le titre annonce sept portes, mais la liste n'en compte que cinq. Faut-il ajouter deux portes, ou reprendre les sept points du chapitre 21.1 ?
-2. **Lignées 3 et 5** : les deux sont « sang d'air ». C'est voulu ? La 5 pourrait être « sang de vif-argent » ou « sang d'éther ».
-3. **Pentacles de Saturne, Vénus et Lune** : ils n'ont pas d'illustration, contrairement à Jupiter, Mars, le Soleil et Mercure.
-4. **La préface** n'est pas signée. Une préface est souvent écrite par une autre personne : souhaitez-vous la signer, ou en faire une seconde partie de l'avant-propos ?
-5. **Mentions légales** : il manque une page de copyright (année, ISBN, éditeur) pour une publication.
+1. **Les Sept Vortex** (1.2, Degré II) : deux portes ajoutées, la **Porte du Cercle de Willis** (la Couronne de la Vision, 3ᵉ) et la **Porte du Tronc cœliaque et de la Veine porte** (le Laboratoire hépatique, 5ᵉ). Les sept portes suivent maintenant l'ordre du sang : cœur, cou, tête, bras, foie, reins, jambes.
+2. **Lignée 5** : « sang de vif-argent et de mouvement ». Le 5 est le nombre de Mercure, dont le métal est le vif-argent : il distingue la Lignée 5 de la Lignée 3 (sang d'air) et colle au Voyageur et à l'Alchimiste.
+3. **Pentacles de Saturne, Vénus et Lune** : illustrés (plomb, cuivre, argent), dans le style des autres sceaux.
+4. **Préface** : signée FiatluxSpirit.
+5. **Tarot** : chaque arcane (I à XXI) a maintenant sa carte, placée à droite de son texte. Le triptyque original du Pendu est conservé dans la section 27.2.
+
+## Point encore ouvert
+
+- **Mentions légales** : il manque une page de copyright (année, ISBN, éditeur) pour une publication.

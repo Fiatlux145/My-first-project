@@ -25,6 +25,8 @@ Le pentacle sacralisé de Saturne doit être rigoureusement gravé sur une plaqu
 Le Carré magique de Saturne : chaque ligne, chaque colonne et chaque diagonale totalise 15.
 :::
 
+![Le Pentacle de Saturne, gravé sur plomb](images/pentacle-saturne.jpg)
+
 ### 13.3 Protocole ritualistique et incantation de Saturne
 
 Enfumez l'enceinte de résine de myrrhe et d'herbe de cyprès. Déposez le pentacle au centre de l'autel, sur un drap de lin noir, entre deux luminaires sombres. Posez la pointe du stylet de fer sur le glyphe pour figer l'alliance et sceller le temps, puis prononcez d'une voix grave l'incantation solennelle :
@@ -103,6 +105,8 @@ Sous les auspices radieux de la sphère vénusienne, le sang s'affranchit des v�
 
 Le sceau de Vénus figure le Pentagramme d'Émeraude encerclé par le Serpent d'Équilibre. Il s'ordonne autour de la rose mystique à sept pétales, qui relie les désirs de la chair à la lumière de l'Esprit.
 
+![Le Pentacle de Vénus, gravé sur cuivre](images/pentacle-venus.jpg)
+
 ### 17.3 Protocole ritualistique et incantation de Vénus
 
 Le rituel s'accomplit exclusivement le vendredi à l'aube, à l'heure exacte où la première lumière du jour éveille la rosée sacrée. L'officiant dispose sur l'autel une lame de cuivre pur gravée du glyphe vénusien, ou un parchemin vierge oint d'essence de rose. Faites brûler dans l'encensoir un mélange à parts égales de résine de styrax noble et de pétales de rose séchés. Les mains tendues au-dessus du sceau, déclamez l'incantation solennelle :
@@ -140,6 +144,8 @@ Reine des eaux nocturnes et souveraine des marées biologiques, la Lune exerce s
 ### 19.2 Représentation du Pentacle sacré de la Lune
 
 Ce sceau représente le Triple Croissant de Séléné enserrant la coupe des eaux matricielles, entouré par l'Océan cosmique de la mémoire réconciliée.
+
+![Le Pentacle de la Lune, gravé sur argent](images/pentacle-lune.jpg)
 
 ### 19.3 Protocole ritualistique et incantation de la Lune
 
